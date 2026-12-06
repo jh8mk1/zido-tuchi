@@ -4,7 +4,13 @@
     "position": null
   },
   "swing_s1": {
-    "last_seen": "2026-12-06T00:00:00",
-    "position": null
+    "last_seen": "2026-12-07T04:00:00",
+    "position": {
+      "direction": "buy",
+      "entry": 160.678,
+      "sl": 160.441,
+      "entry_time": "2026-12-07T04:00:00",
+      "tp": 161.27
+    }
   }
 }
