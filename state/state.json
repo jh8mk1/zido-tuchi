@@ -1,13 +1,7 @@
 {
   "daytrade_v5": {
     "last_seen": "2026-12-21T20:55:00",
-    "position": {
-      "direction": "sell",
-      "entry": 161.525,
-      "sl": 161.633,
-      "entry_time": "2026-12-21T20:55:00",
-      "tp": 161.309
-    }
+    "position": null
   },
   "swing_s1": {
     "last_seen": "2026-12-21T16:00:00",
